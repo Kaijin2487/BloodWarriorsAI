@@ -1,0 +1,22 @@
+{
+  "name": "bloodwarriors",
+  "version": "1.0.0",
+  "description": "Thalassemia Support & Blood Management System",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "client-only": "cd client && npm start",
+    "server-only": "cd server && npm run dev"
+  },
+  "keywords": ["thalassemia", "blood-management", "mern-stack", "healthcare"],
+  "author": "BloodWarriors Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+} 
